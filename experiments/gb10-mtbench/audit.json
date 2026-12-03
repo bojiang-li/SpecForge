@@ -1,0 +1,365 @@
+{
+  "metrics": {
+    "target-b1": {
+      "math": {
+        "conversations": 10,
+        "timed_requests": 20,
+        "untimed_requests": 2,
+        "output_tokens": 7315,
+        "verified_steps": 0,
+        "step_weighted_accept_length": null,
+        "output_tokens_per_second": 13.801288434598073,
+        "elapsed_seconds": 530.0229782650022,
+        "stop_reasons": {
+          "stop": 19,
+          "length": 1
+        }
+      },
+      "extraction": {
+        "conversations": 10,
+        "timed_requests": 20,
+        "untimed_requests": 2,
+        "output_tokens": 1901,
+        "verified_steps": 0,
+        "step_weighted_accept_length": null,
+        "output_tokens_per_second": 13.629978613013938,
+        "elapsed_seconds": 139.47197233199768,
+        "stop_reasons": {
+          "stop": 20
+        }
+      },
+      "writing": {
+        "conversations": 10,
+        "timed_requests": 20,
+        "untimed_requests": 2,
+        "output_tokens": 5787,
+        "verified_steps": 0,
+        "step_weighted_accept_length": null,
+        "output_tokens_per_second": 13.716150343806376,
+        "elapsed_seconds": 421.9113858439996,
+        "stop_reasons": {
+          "stop": 20
+        }
+      },
+      "reasoning": {
+        "conversations": 10,
+        "timed_requests": 20,
+        "untimed_requests": 2,
+        "output_tokens": 7353,
+        "verified_steps": 0,
+        "step_weighted_accept_length": null,
+        "output_tokens_per_second": 13.672253620533349,
+        "elapsed_seconds": 537.804534941999,
+        "stop_reasons": {
+          "stop": 20
+        }
+      }
+    },
+    "eagle-b1": {
+      "math": {
+        "conversations": 10,
+        "timed_requests": 20,
+        "untimed_requests": 2,
+        "output_tokens": 6870,
+        "verified_steps": 3029,
+        "step_weighted_accept_length": 2.268075272367118,
+        "output_tokens_per_second": 27.48601603474284,
+        "elapsed_seconds": 249.94528094999987,
+        "stop_reasons": {
+          "stop": 20
+        }
+      },
+      "extraction": {
+        "conversations": 10,
+        "timed_requests": 20,
+        "untimed_requests": 2,
+        "output_tokens": 2117,
+        "verified_steps": 787,
+        "step_weighted_accept_length": 2.689961880559085,
+        "output_tokens_per_second": 31.249488427552148,
+        "elapsed_seconds": 67.74510900899986,
+        "stop_reasons": {
+          "stop": 20
+        }
+      },
+      "writing": {
+        "conversations": 10,
+        "timed_requests": 20,
+        "untimed_requests": 2,
+        "output_tokens": 5693,
+        "verified_steps": 3098,
+        "step_weighted_accept_length": 1.8376371852808264,
+        "output_tokens_per_second": 22.219563970937216,
+        "elapsed_seconds": 256.2156488510009,
+        "stop_reasons": {
+          "stop": 20
+        }
+      },
+      "reasoning": {
+        "conversations": 10,
+        "timed_requests": 20,
+        "untimed_requests": 2,
+        "output_tokens": 6771,
+        "verified_steps": 3236,
+        "step_weighted_accept_length": 2.092398022249691,
+        "output_tokens_per_second": 25.348475288031654,
+        "elapsed_seconds": 267.11665782899945,
+        "stop_reasons": {
+          "stop": 19,
+          "length": 1
+        }
+      }
+    },
+    "dflash-b1": {
+      "math": {
+        "conversations": 10,
+        "timed_requests": 20,
+        "untimed_requests": 2,
+        "output_tokens": 6874,
+        "verified_steps": 907,
+        "step_weighted_accept_length": 7.57883131201764,
+        "output_tokens_per_second": 84.67667353768063,
+        "elapsed_seconds": 81.17938167399916,
+        "stop_reasons": {
+          "stop": 20
+        }
+      },
+      "extraction": {
+        "conversations": 10,
+        "timed_requests": 20,
+        "untimed_requests": 2,
+        "output_tokens": 2128,
+        "verified_steps": 321,
+        "step_weighted_accept_length": 6.629283489096573,
+        "output_tokens_per_second": 68.70239052124516,
+        "elapsed_seconds": 30.974176937001175,
+        "stop_reasons": {
+          "stop": 20
+        }
+      },
+      "writing": {
+        "conversations": 10,
+        "timed_requests": 20,
+        "untimed_requests": 2,
+        "output_tokens": 5269,
+        "verified_steps": 2204,
+        "step_weighted_accept_length": 2.3906533575317606,
+        "output_tokens_per_second": 27.359759203336722,
+        "elapsed_seconds": 192.58210428099846,
+        "stop_reasons": {
+          "stop": 20
+        }
+      },
+      "reasoning": {
+        "conversations": 10,
+        "timed_requests": 20,
+        "untimed_requests": 2,
+        "output_tokens": 7221,
+        "verified_steps": 1985,
+        "step_weighted_accept_length": 3.6377833753148616,
+        "output_tokens_per_second": 41.27102334143162,
+        "elapsed_seconds": 174.96537316899776,
+        "stop_reasons": {
+          "stop": 19,
+          "length": 1
+        }
+      }
+    },
+    "target-b4": {
+      "math": {
+        "conversations": 10,
+        "timed_requests": 20,
+        "untimed_requests": 8,
+        "output_tokens": 6857,
+        "verified_steps": 0,
+        "step_weighted_accept_length": null,
+        "output_tokens_per_second": 42.971731308975684,
+        "elapsed_seconds": 159.57001943200157,
+        "stop_reasons": {
+          "stop": 20
+        }
+      },
+      "extraction": {
+        "conversations": 10,
+        "timed_requests": 20,
+        "untimed_requests": 8,
+        "output_tokens": 2147,
+        "verified_steps": 0,
+        "step_weighted_accept_length": null,
+        "output_tokens_per_second": 42.374138927666245,
+        "elapsed_seconds": 50.66769624900189,
+        "stop_reasons": {
+          "stop": 20
+        }
+      },
+      "writing": {
+        "conversations": 10,
+        "timed_requests": 20,
+        "untimed_requests": 8,
+        "output_tokens": 5653,
+        "verified_steps": 0,
+        "step_weighted_accept_length": null,
+        "output_tokens_per_second": 47.38341328273545,
+        "elapsed_seconds": 119.303351286002,
+        "stop_reasons": {
+          "stop": 20
+        }
+      },
+      "reasoning": {
+        "conversations": 10,
+        "timed_requests": 20,
+        "untimed_requests": 8,
+        "output_tokens": 6770,
+        "verified_steps": 0,
+        "step_weighted_accept_length": null,
+        "output_tokens_per_second": 44.77074918443986,
+        "elapsed_seconds": 151.21480259599775,
+        "stop_reasons": {
+          "stop": 19,
+          "length": 1
+        }
+      }
+    },
+    "eagle-b4": {
+      "math": {
+        "conversations": 10,
+        "timed_requests": 20,
+        "untimed_requests": 8,
+        "output_tokens": 6970,
+        "verified_steps": 3038,
+        "step_weighted_accept_length": 2.294272547728769,
+        "output_tokens_per_second": 77.5381139839699,
+        "elapsed_seconds": 89.89127593999729,
+        "stop_reasons": {
+          "stop": 20
+        }
+      },
+      "extraction": {
+        "conversations": 10,
+        "timed_requests": 20,
+        "untimed_requests": 8,
+        "output_tokens": 2067,
+        "verified_steps": 767,
+        "step_weighted_accept_length": 2.694915254237288,
+        "output_tokens_per_second": 96.38642062160464,
+        "elapsed_seconds": 21.444929552002577,
+        "stop_reasons": {
+          "stop": 20
+        }
+      },
+      "writing": {
+        "conversations": 10,
+        "timed_requests": 20,
+        "untimed_requests": 8,
+        "output_tokens": 5386,
+        "verified_steps": 2976,
+        "step_weighted_accept_length": 1.8098118279569892,
+        "output_tokens_per_second": 73.68254158312337,
+        "elapsed_seconds": 73.09736993700062,
+        "stop_reasons": {
+          "stop": 20
+        }
+      },
+      "reasoning": {
+        "conversations": 10,
+        "timed_requests": 20,
+        "untimed_requests": 8,
+        "output_tokens": 6748,
+        "verified_steps": 3213,
+        "step_weighted_accept_length": 2.100217864923747,
+        "output_tokens_per_second": 78.51314572642205,
+        "elapsed_seconds": 85.94739056199978,
+        "stop_reasons": {
+          "stop": 19,
+          "length": 1
+        }
+      }
+    },
+    "dflash-b4": {
+      "math": {
+        "conversations": 10,
+        "timed_requests": 20,
+        "untimed_requests": 8,
+        "output_tokens": 6990,
+        "verified_steps": 929,
+        "step_weighted_accept_length": 7.524219590958019,
+        "output_tokens_per_second": 229.07377484839898,
+        "elapsed_seconds": 30.514186988999427,
+        "stop_reasons": {
+          "stop": 20
+        }
+      },
+      "extraction": {
+        "conversations": 10,
+        "timed_requests": 20,
+        "untimed_requests": 8,
+        "output_tokens": 2072,
+        "verified_steps": 310,
+        "step_weighted_accept_length": 6.683870967741935,
+        "output_tokens_per_second": 180.34278824157548,
+        "elapsed_seconds": 11.489231258998188,
+        "stop_reasons": {
+          "stop": 20
+        }
+      },
+      "writing": {
+        "conversations": 10,
+        "timed_requests": 20,
+        "untimed_requests": 8,
+        "output_tokens": 5497,
+        "verified_steps": 2323,
+        "step_weighted_accept_length": 2.366336633663366,
+        "output_tokens_per_second": 82.82426458828633,
+        "elapsed_seconds": 66.36943928600158,
+        "stop_reasons": {
+          "stop": 19,
+          "length": 1
+        }
+      },
+      "reasoning": {
+        "conversations": 10,
+        "timed_requests": 20,
+        "untimed_requests": 8,
+        "output_tokens": 6847,
+        "verified_steps": 1963,
+        "step_weighted_accept_length": 3.488028527763627,
+        "output_tokens_per_second": 102.72079920364413,
+        "elapsed_seconds": 66.65641284999947,
+        "stop_reasons": {
+          "stop": 19,
+          "length": 1
+        }
+      }
+    }
+  },
+  "matched_inputs": {
+    "eagle-b1": {
+      "baseline": "target-b1",
+      "same_first_turn_prompts": 40,
+      "same_second_turn_prompts": 18,
+      "equal_output_ids_on_identical_prompts": 30,
+      "compared_identical_prompts": 58
+    },
+    "dflash-b1": {
+      "baseline": "target-b1",
+      "same_first_turn_prompts": 40,
+      "same_second_turn_prompts": 19,
+      "equal_output_ids_on_identical_prompts": 27,
+      "compared_identical_prompts": 59
+    },
+    "eagle-b4": {
+      "baseline": "target-b4",
+      "same_first_turn_prompts": 40,
+      "same_second_turn_prompts": 20,
+      "equal_output_ids_on_identical_prompts": 31,
+      "compared_identical_prompts": 60
+    },
+    "dflash-b4": {
+      "baseline": "target-b4",
+      "same_first_turn_prompts": 40,
+      "same_second_turn_prompts": 18,
+      "equal_output_ids_on_identical_prompts": 29,
+      "compared_identical_prompts": 58
+    }
+  }
+}

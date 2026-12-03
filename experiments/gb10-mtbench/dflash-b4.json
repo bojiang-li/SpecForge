@@ -1,0 +1,162 @@
+{
+  "concurrency": 4,
+  "created_at": "2026-12-03T14:18:08+0000",
+  "draft_model": null,
+  "model": "/target/snapshots/b968826d9c46dd6066d109eabc6255188de91218",
+  "runs": [
+    {
+      "config": {
+        "algorithm": "DFLASH",
+        "args": [],
+        "batch_size": 4,
+        "block_size": 16,
+        "draft_model": "/job/dflash",
+        "draft_tokens": null,
+        "label": "dflash-b4",
+        "steps": null,
+        "topk": null
+      },
+      "metrics": {
+        "accept_length_macro": 7.692285650389222,
+        "accept_length_micro": 7.524219590958019,
+        "accuracy": null,
+        "latency_seconds": 30.514186988999427,
+        "num_failed": 0,
+        "num_requests": 20,
+        "num_requests_with_acceptance_stats": 20,
+        "num_samples": 10,
+        "num_scored": 0,
+        "output_tokens": 6990,
+        "spec_verify_count": 929,
+        "throughput_tokens_per_second": 229.07377484839898
+      },
+      "task": {
+        "max_new_tokens": null,
+        "name": "mtbench",
+        "num_samples": 10,
+        "options": {},
+        "path": null,
+        "subset": [
+          "math"
+        ]
+      }
+    },
+    {
+      "config": {
+        "algorithm": "DFLASH",
+        "args": [],
+        "batch_size": 4,
+        "block_size": 16,
+        "draft_model": "/job/dflash",
+        "draft_tokens": null,
+        "label": "dflash-b4",
+        "steps": null,
+        "topk": null
+      },
+      "metrics": {
+        "accept_length_macro": 5.602944345885523,
+        "accept_length_micro": 6.683870967741935,
+        "accuracy": null,
+        "latency_seconds": 11.489231258998188,
+        "num_failed": 0,
+        "num_requests": 20,
+        "num_requests_with_acceptance_stats": 20,
+        "num_samples": 10,
+        "num_scored": 0,
+        "output_tokens": 2072,
+        "spec_verify_count": 310,
+        "throughput_tokens_per_second": 180.34278824157548
+      },
+      "task": {
+        "max_new_tokens": null,
+        "name": "mtbench",
+        "num_samples": 10,
+        "options": {},
+        "path": null,
+        "subset": [
+          "extraction"
+        ]
+      }
+    },
+    {
+      "config": {
+        "algorithm": "DFLASH",
+        "args": [],
+        "batch_size": 4,
+        "block_size": 16,
+        "draft_model": "/job/dflash",
+        "draft_tokens": null,
+        "label": "dflash-b4",
+        "steps": null,
+        "topk": null
+      },
+      "metrics": {
+        "accept_length_macro": 2.8876904792604163,
+        "accept_length_micro": 2.366336633663366,
+        "accuracy": null,
+        "latency_seconds": 66.36943928600158,
+        "num_failed": 0,
+        "num_requests": 20,
+        "num_requests_with_acceptance_stats": 20,
+        "num_samples": 10,
+        "num_scored": 0,
+        "output_tokens": 5497,
+        "spec_verify_count": 2323,
+        "throughput_tokens_per_second": 82.82426458828633
+      },
+      "task": {
+        "max_new_tokens": null,
+        "name": "mtbench",
+        "num_samples": 10,
+        "options": {},
+        "path": null,
+        "subset": [
+          "writing"
+        ]
+      }
+    },
+    {
+      "config": {
+        "algorithm": "DFLASH",
+        "args": [],
+        "batch_size": 4,
+        "block_size": 16,
+        "draft_model": "/job/dflash",
+        "draft_tokens": null,
+        "label": "dflash-b4",
+        "steps": null,
+        "topk": null
+      },
+      "metrics": {
+        "accept_length_macro": 3.752292650257659,
+        "accept_length_micro": 3.488028527763627,
+        "accuracy": null,
+        "latency_seconds": 66.65641284999947,
+        "num_failed": 0,
+        "num_requests": 20,
+        "num_requests_with_acceptance_stats": 20,
+        "num_samples": 10,
+        "num_scored": 0,
+        "output_tokens": 6847,
+        "spec_verify_count": 1963,
+        "throughput_tokens_per_second": 102.72079920364413
+      },
+      "task": {
+        "max_new_tokens": null,
+        "name": "mtbench",
+        "num_samples": 10,
+        "options": {},
+        "path": null,
+        "subset": [
+          "reasoning"
+        ]
+      }
+    }
+  ],
+  "sampling": {
+    "max_new_tokens": 1024,
+    "temperature": 0.0,
+    "top_k": -1,
+    "top_p": 1.0
+  }
+}

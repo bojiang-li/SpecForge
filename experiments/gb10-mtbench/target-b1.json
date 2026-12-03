@@ -1,0 +1,162 @@
+{
+  "concurrency": 1,
+  "created_at": "2026-12-03T12:36:17+0000",
+  "draft_model": null,
+  "model": "/target/snapshots/b968826d9c46dd6066d109eabc6255188de91218",
+  "runs": [
+    {
+      "config": {
+        "algorithm": null,
+        "args": [],
+        "batch_size": 1,
+        "block_size": null,
+        "draft_model": null,
+        "draft_tokens": null,
+        "label": "target-b1",
+        "steps": null,
+        "topk": null
+      },
+      "metrics": {
+        "accept_length_macro": null,
+        "accept_length_micro": null,
+        "accuracy": null,
+        "latency_seconds": 530.0229782650022,
+        "num_failed": 0,
+        "num_requests": 20,
+        "num_requests_with_acceptance_stats": 0,
+        "num_samples": 10,
+        "num_scored": 0,
+        "output_tokens": 7315,
+        "spec_verify_count": null,
+        "throughput_tokens_per_second": 13.801288434598073
+      },
+      "task": {
+        "max_new_tokens": null,
+        "name": "mtbench",
+        "num_samples": 10,
+        "options": {},
+        "path": null,
+        "subset": [
+          "math"
+        ]
+      }
+    },
+    {
+      "config": {
+        "algorithm": null,
+        "args": [],
+        "batch_size": 1,
+        "block_size": null,
+        "draft_model": null,
+        "draft_tokens": null,
+        "label": "target-b1",
+        "steps": null,
+        "topk": null
+      },
+      "metrics": {
+        "accept_length_macro": null,
+        "accept_length_micro": null,
+        "accuracy": null,
+        "latency_seconds": 139.47197233199768,
+        "num_failed": 0,
+        "num_requests": 20,
+        "num_requests_with_acceptance_stats": 0,
+        "num_samples": 10,
+        "num_scored": 0,
+        "output_tokens": 1901,
+        "spec_verify_count": null,
+        "throughput_tokens_per_second": 13.629978613013938
+      },
+      "task": {
+        "max_new_tokens": null,
+        "name": "mtbench",
+        "num_samples": 10,
+        "options": {},
+        "path": null,
+        "subset": [
+          "extraction"
+        ]
+      }
+    },
+    {
+      "config": {
+        "algorithm": null,
+        "args": [],
+        "batch_size": 1,
+        "block_size": null,
+        "draft_model": null,
+        "draft_tokens": null,
+        "label": "target-b1",
+        "steps": null,
+        "topk": null
+      },
+      "metrics": {
+        "accept_length_macro": null,
+        "accept_length_micro": null,
+        "accuracy": null,
+        "latency_seconds": 421.9113858439996,
+        "num_failed": 0,
+        "num_requests": 20,
+        "num_requests_with_acceptance_stats": 0,
+        "num_samples": 10,
+        "num_scored": 0,
+        "output_tokens": 5787,
+        "spec_verify_count": null,
+        "throughput_tokens_per_second": 13.716150343806376
+      },
+      "task": {
+        "max_new_tokens": null,
+        "name": "mtbench",
+        "num_samples": 10,
+        "options": {},
+        "path": null,
+        "subset": [
+          "writing"
+        ]
+      }
+    },
+    {
+      "config": {
+        "algorithm": null,
+        "args": [],
+        "batch_size": 1,
+        "block_size": null,
+        "draft_model": null,
+        "draft_tokens": null,
+        "label": "target-b1",
+        "steps": null,
+        "topk": null
+      },
+      "metrics": {
+        "accept_length_macro": null,
+        "accept_length_micro": null,
+        "accuracy": null,
+        "latency_seconds": 537.804534941999,
+        "num_failed": 0,
+        "num_requests": 20,
+        "num_requests_with_acceptance_stats": 0,
+        "num_samples": 10,
+        "num_scored": 0,
+        "output_tokens": 7353,
+        "spec_verify_count": null,
+        "throughput_tokens_per_second": 13.672253620533349
+      },
+      "task": {
+        "max_new_tokens": null,
+        "name": "mtbench",
+        "num_samples": 10,
+        "options": {},
+        "path": null,
+        "subset": [
+          "reasoning"
+        ]
+      }
+    }
+  ],
+  "sampling": {
+    "max_new_tokens": 1024,
+    "temperature": 0.0,
+    "top_k": -1,
+    "top_p": 1.0
+  }
+}
