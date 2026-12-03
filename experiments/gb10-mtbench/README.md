@@ -46,3 +46,5 @@ python -m specforge.benchmarks.plot eagle-b1.json dflash-b1.json eagle-b4.json d
 ```
 
 [Throughput plot](throughput.png) · [Step-weighted acceptance plot](acceptance.png)
+
+[Conditional score checks for five selected first turns](first-divergence/README.md) compare exact token prefixes on a second GB10.

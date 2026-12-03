@@ -1,0 +1,303 @@
+{
+  "target_checkpoint": "Qwen/Qwen3-8B",
+  "target_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+  "selection": "Five deliberately chosen first turns based on equality patterns in the prior concurrency-one run.",
+  "matching": "Same public rendered prompts and model weights on a second GB10.",
+  "diagnostic": "Fresh one-token target prefill on the exact common token prefix. This is independent of the speculative verifier's internal logits.",
+  "statuses": {
+    "eagle_different": 1,
+    "dflash_different": 2,
+    "eagle_identical": 4,
+    "dflash_identical": 3
+  },
+  "cases": {
+    "45070360": {
+      "category": "reasoning",
+      "selection_basis_on_first_device": "three_distinct_outputs",
+      "first_turn_text_sha256": "8206572a6c5e87d10232f29d54f80676779456e136717565bd9421c40f922920",
+      "input_tokens": 48,
+      "modes": {
+        "target": {
+          "output_sha256": "01f7668f730968ff19c754d43c94c6c8ccd6931a7dcc68e343a1a63d21c3c547",
+          "matches_earlier": true,
+          "completion_tokens": 124,
+          "finish_reason": {
+            "type": "stop",
+            "matched": 151645
+          },
+          "spec_verify_count": null,
+          "spec_accept_length": null,
+          "initial_output_sha256": "01f7668f730968ff19c754d43c94c6c8ccd6931a7dcc68e343a1a63d21c3c547"
+        },
+        "eagle": {
+          "output_sha256": "d1a4cdd28c60172a842350673c0e946c53db5547edf62771eabec44179c0f6be",
+          "matches_earlier": true,
+          "completion_tokens": 123,
+          "finish_reason": {
+            "type": "stop",
+            "matched": 151645
+          },
+          "spec_verify_count": 68,
+          "spec_accept_length": 1.8088235294117647,
+          "initial_output_sha256": "d1a4cdd28c60172a842350673c0e946c53db5547edf62771eabec44179c0f6be"
+        },
+        "dflash": {
+          "output_sha256": "4e96f7837cda197da1d499e9aa033e4a4cdcf2ba6017c6036f2accd92acab53a",
+          "matches_earlier": false,
+          "completion_tokens": 96,
+          "finish_reason": {
+            "type": "stop",
+            "matched": 151645
+          },
+          "spec_verify_count": 40,
+          "spec_accept_length": 2.4,
+          "initial_output_sha256": "a21b3d632301c9af8fbb7fecf66f978aee97573f08b651861673d4cd3c4d2e72"
+        }
+      },
+      "comparisons": {
+        "eagle": {
+          "status": "different",
+          "shared_ids": 37,
+          "original_target_choice": 311,
+          "draft_mode_choice": 498,
+          "cold_target_choice": 311,
+          "cold_target_logprob_advantage_over_draft": 0.0,
+          "target_rank_top8": 2,
+          "draft_rank_top8": 1
+        },
+        "dflash": {
+          "status": "different",
+          "shared_ids": 51,
+          "original_target_choice": 11,
+          "draft_mode_choice": 13,
+          "cold_target_choice": 13,
+          "cold_target_logprob_advantage_over_draft": -0.25,
+          "target_rank_top8": 2,
+          "draft_rank_top8": 1
+        }
+      }
+    },
+    "82969860": {
+      "category": "math",
+      "selection_basis_on_first_device": "both_drafts_same_difference",
+      "first_turn_text_sha256": "8adfdbcd7c0f151db2ed28990e3799ba93e483b18a74d7852b6903fa4b06cfd4",
+      "input_tokens": 62,
+      "modes": {
+        "target": {
+          "output_sha256": "9c38db7dc68f13f92196a3e825ea09d5c0fcacd3a6010863a100842cc5cd555c",
+          "matches_earlier": false,
+          "completion_tokens": 89,
+          "finish_reason": {
+            "type": "stop",
+            "matched": 151645
+          },
+          "spec_verify_count": null,
+          "spec_accept_length": null,
+          "initial_output_sha256": "dcfef2c6cd667c62003412fc6b6bbb609610231a8ea9653eb20847b3d856020a"
+        },
+        "eagle": {
+          "output_sha256": "9c38db7dc68f13f92196a3e825ea09d5c0fcacd3a6010863a100842cc5cd555c",
+          "matches_earlier": true,
+          "completion_tokens": 89,
+          "finish_reason": {
+            "type": "stop",
+            "matched": 151645
+          },
+          "spec_verify_count": 42,
+          "spec_accept_length": 2.119047619047619,
+          "initial_output_sha256": "9c38db7dc68f13f92196a3e825ea09d5c0fcacd3a6010863a100842cc5cd555c"
+        },
+        "dflash": {
+          "output_sha256": "dcfef2c6cd667c62003412fc6b6bbb609610231a8ea9653eb20847b3d856020a",
+          "matches_earlier": false,
+          "completion_tokens": 90,
+          "finish_reason": {
+            "type": "stop",
+            "matched": 151645
+          },
+          "spec_verify_count": 19,
+          "spec_accept_length": 4.7368421052631575,
+          "initial_output_sha256": "9c38db7dc68f13f92196a3e825ea09d5c0fcacd3a6010863a100842cc5cd555c"
+        }
+      },
+      "comparisons": {
+        "eagle": {
+          "status": "identical",
+          "shared_ids": 89
+        },
+        "dflash": {
+          "status": "different",
+          "shared_ids": 30,
+          "original_target_choice": 1124,
+          "draft_mode_choice": 23,
+          "cold_target_choice": 23,
+          "cold_target_logprob_advantage_over_draft": 0.0,
+          "target_rank_top8": 1,
+          "draft_rank_top8": 2
+        }
+      }
+    },
+    "96536319": {
+      "category": "extraction",
+      "selection_basis_on_first_device": "all_equal_in_first_run",
+      "first_turn_text_sha256": "b565241f56c817e719310938b6bc917f394d86da328c8f2101097704da0ea54f",
+      "input_tokens": 211,
+      "modes": {
+        "target": {
+          "output_sha256": "e5ed22291ddfe8ceb993d65cdeeb2fdc5489cf6859686d719d1ccee9fd4ada95",
+          "matches_earlier": true,
+          "completion_tokens": 9,
+          "finish_reason": {
+            "type": "stop",
+            "matched": 151645
+          },
+          "spec_verify_count": null,
+          "spec_accept_length": null,
+          "initial_output_sha256": "e5ed22291ddfe8ceb993d65cdeeb2fdc5489cf6859686d719d1ccee9fd4ada95"
+        },
+        "eagle": {
+          "output_sha256": "e5ed22291ddfe8ceb993d65cdeeb2fdc5489cf6859686d719d1ccee9fd4ada95",
+          "matches_earlier": true,
+          "completion_tokens": 9,
+          "finish_reason": {
+            "type": "stop",
+            "matched": 151645
+          },
+          "spec_verify_count": 4,
+          "spec_accept_length": 2.25,
+          "initial_output_sha256": "e5ed22291ddfe8ceb993d65cdeeb2fdc5489cf6859686d719d1ccee9fd4ada95"
+        },
+        "dflash": {
+          "output_sha256": "e5ed22291ddfe8ceb993d65cdeeb2fdc5489cf6859686d719d1ccee9fd4ada95",
+          "matches_earlier": true,
+          "completion_tokens": 9,
+          "finish_reason": {
+            "type": "stop",
+            "matched": 151645
+          },
+          "spec_verify_count": 2,
+          "spec_accept_length": 4.5,
+          "initial_output_sha256": "e5ed22291ddfe8ceb993d65cdeeb2fdc5489cf6859686d719d1ccee9fd4ada95"
+        }
+      },
+      "comparisons": {
+        "dflash": {
+          "status": "identical",
+          "shared_ids": 9
+        },
+        "eagle": {
+          "status": "identical",
+          "shared_ids": 9
+        }
+      }
+    },
+    "37403084": {
+      "category": "extraction",
+      "selection_basis_on_first_device": "eagle_only_difference",
+      "first_turn_text_sha256": "5108f3c3374036b268f62cdf9669bd09782f8b52a1afcbbb93d438bf5ca74099",
+      "input_tokens": 221,
+      "modes": {
+        "target": {
+          "output_sha256": "efa5246c7a25cb17aa951818a72660d81e763d7bcac8d84b897918e5064e48ba",
+          "matches_earlier": false,
+          "completion_tokens": 165,
+          "finish_reason": {
+            "type": "stop",
+            "matched": 151645
+          },
+          "spec_verify_count": null,
+          "spec_accept_length": null,
+          "initial_output_sha256": "1795474fdf91a1427cb5a48ac0b173d4fbf829813d5338a8196d4c537fe38f75"
+        },
+        "eagle": {
+          "output_sha256": "efa5246c7a25cb17aa951818a72660d81e763d7bcac8d84b897918e5064e48ba",
+          "matches_earlier": true,
+          "completion_tokens": 165,
+          "finish_reason": {
+            "type": "stop",
+            "matched": 151645
+          },
+          "spec_verify_count": 61,
+          "spec_accept_length": 2.7049180327868854,
+          "initial_output_sha256": "efa5246c7a25cb17aa951818a72660d81e763d7bcac8d84b897918e5064e48ba"
+        },
+        "dflash": {
+          "output_sha256": "efa5246c7a25cb17aa951818a72660d81e763d7bcac8d84b897918e5064e48ba",
+          "matches_earlier": false,
+          "completion_tokens": 165,
+          "finish_reason": {
+            "type": "stop",
+            "matched": 151645
+          },
+          "spec_verify_count": 26,
+          "spec_accept_length": 6.346153846153846,
+          "initial_output_sha256": "1795474fdf91a1427cb5a48ac0b173d4fbf829813d5338a8196d4c537fe38f75"
+        }
+      },
+      "comparisons": {
+        "dflash": {
+          "status": "identical",
+          "shared_ids": 165
+        },
+        "eagle": {
+          "status": "identical",
+          "shared_ids": 165
+        }
+      }
+    },
+    "68335013": {
+      "category": "extraction",
+      "selection_basis_on_first_device": "dflash_only_difference",
+      "first_turn_text_sha256": "1421b5081852c939f4a2771369c4e288340951ec60a8e008d672a40f453bb9bc",
+      "input_tokens": 345,
+      "modes": {
+        "target": {
+          "output_sha256": "6853cf2e3ab3ea9fb8b13d05f39caa06affacdb65eae84c78d9459835ac220e9",
+          "matches_earlier": true,
+          "completion_tokens": 32,
+          "finish_reason": {
+            "type": "stop",
+            "matched": 151645
+          },
+          "spec_verify_count": null,
+          "spec_accept_length": null,
+          "initial_output_sha256": "6853cf2e3ab3ea9fb8b13d05f39caa06affacdb65eae84c78d9459835ac220e9"
+        },
+        "eagle": {
+          "output_sha256": "6853cf2e3ab3ea9fb8b13d05f39caa06affacdb65eae84c78d9459835ac220e9",
+          "matches_earlier": true,
+          "completion_tokens": 32,
+          "finish_reason": {
+            "type": "stop",
+            "matched": 151645
+          },
+          "spec_verify_count": 13,
+          "spec_accept_length": 2.4615384615384617,
+          "initial_output_sha256": "6853cf2e3ab3ea9fb8b13d05f39caa06affacdb65eae84c78d9459835ac220e9"
+        },
+        "dflash": {
+          "output_sha256": "6853cf2e3ab3ea9fb8b13d05f39caa06affacdb65eae84c78d9459835ac220e9",
+          "matches_earlier": false,
+          "completion_tokens": 32,
+          "finish_reason": {
+            "type": "stop",
+            "matched": 151645
+          },
+          "spec_verify_count": 7,
+          "spec_accept_length": 4.571428571428571,
+          "initial_output_sha256": "f8f30b2e1a3d8f7f426fa729b1855f7b7f6ebac008d42aa2d0237c7d36e59a14"
+        }
+      },
+      "comparisons": {
+        "dflash": {
+          "status": "identical",
+          "shared_ids": 32
+        },
+        "eagle": {
+          "status": "identical",
+          "shared_ids": 32
+        }
+      }
+    }
+  }
+}
